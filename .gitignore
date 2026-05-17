@@ -4,3 +4,4 @@ backend/static/
 backend/airplane-war
 .DS_Store
 *.exe
+.claude/
